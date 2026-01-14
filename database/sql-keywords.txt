@@ -1,0 +1,407 @@
+-- SQL Server Keywords and Functions
+-- Complete list of SQL keywords used for question generation
+
+-- ============================================
+-- DATA MANIPULATION KEYWORDS
+-- ============================================
+SELECT
+FROM
+WHERE
+INSERT
+UPDATE
+DELETE
+MERGE
+INTO
+VALUES
+SET
+
+-- ============================================
+-- DATA DEFINITION KEYWORDS
+-- ============================================
+CREATE
+ALTER
+DROP
+TABLE
+VIEW
+INDEX
+PROCEDURE
+FUNCTION
+TRIGGER
+SCHEMA
+DATABASE
+TRUNCATE
+
+-- ============================================
+-- QUERY OPERATORS
+-- ============================================
+DISTINCT
+TOP
+ORDER BY
+GROUP BY
+HAVING
+UNION
+UNION ALL
+INTERSECT
+EXCEPT
+MINUS
+
+-- ============================================
+-- JOIN KEYWORDS
+-- ============================================
+INNER JOIN
+LEFT JOIN
+LEFT OUTER JOIN
+RIGHT JOIN
+RIGHT OUTER JOIN
+FULL JOIN
+FULL OUTER JOIN
+CROSS JOIN
+ON
+USING
+
+-- ============================================
+-- CONDITIONAL OPERATORS
+-- ============================================
+AND
+OR
+NOT
+IN
+NOT IN
+EXISTS
+NOT EXISTS
+LIKE
+NOT LIKE
+BETWEEN
+NOT BETWEEN
+IS NULL
+IS NOT NULL
+CASE
+WHEN
+THEN
+ELSE
+END
+IF
+ELSE IF
+
+-- ============================================
+-- COMPARISON OPERATORS
+-- ============================================
+=
+<>
+!=
+<
+>
+<=
+>=
+!<
+!>
+
+-- ============================================
+-- AGGREGATE FUNCTIONS
+-- ============================================
+COUNT
+SUM
+AVG
+MIN
+MAX
+STDEV
+STDEVP
+VAR
+VARP
+CHECKSUM_AGG
+GROUPING
+GROUPING_ID
+
+-- ============================================
+-- STRING FUNCTIONS
+-- ============================================
+CONCAT
+SUBSTRING
+LEFT
+RIGHT
+LEN
+LENGTH
+CHARINDEX
+PATINDEX
+REPLACE
+STUFF
+REVERSE
+UPPER
+LOWER
+LTRIM
+RTRIM
+TRIM
+SPACE
+REPLICATE
+ASCII
+CHAR
+UNICODE
+NCHAR
+SOUNDEX
+DIFFERENCE
+FORMAT
+QUOTENAME
+STRING_AGG
+STRING_SPLIT
+STRING_ESCAPE
+
+-- ============================================
+-- NUMERIC FUNCTIONS
+-- ============================================
+ABS
+CEILING
+FLOOR
+ROUND
+SQUARE
+SQRT
+POWER
+EXP
+LOG
+LOG10
+SIN
+COS
+TAN
+ASIN
+ACOS
+ATAN
+ATN2
+RAND
+PI
+DEGREES
+RADIANS
+SIGN
+
+-- ============================================
+-- DATE AND TIME FUNCTIONS
+-- ============================================
+GETDATE
+GETUTCDATE
+SYSDATETIME
+SYSUTCDATETIME
+SYSDATETIMEOFFSET
+CURRENT_TIMESTAMP
+DATEADD
+DATEDIFF
+DATENAME
+DATEPART
+DAY
+MONTH
+YEAR
+EOMONTH
+ISDATE
+SWITCHOFFSET
+TODATETIMEOFFSET
+FORMAT
+
+-- ============================================
+-- CONVERSION FUNCTIONS
+-- ============================================
+CAST
+CONVERT
+PARSE
+TRY_PARSE
+TRY_CAST
+TRY_CONVERT
+
+-- ============================================
+-- NULL HANDLING FUNCTIONS
+-- ============================================
+ISNULL
+COALESCE
+NULLIF
+
+-- ============================================
+-- WINDOW FUNCTIONS
+-- ============================================
+ROW_NUMBER
+RANK
+DENSE_RANK
+NTILE
+LAG
+LEAD
+FIRST_VALUE
+LAST_VALUE
+PERCENT_RANK
+CUME_DIST
+OVER
+PARTITION BY
+ROWS
+RANGE
+UNBOUNDED PRECEDING
+UNBOUNDED FOLLOWING
+CURRENT ROW
+
+-- ============================================
+-- COMMON TABLE EXPRESSIONS
+-- ============================================
+WITH
+AS
+RECURSIVE
+
+-- ============================================
+-- SUBQUERY KEYWORDS
+-- ============================================
+ALL
+ANY
+SOME
+EXISTS
+NOT EXISTS
+
+-- ============================================
+-- TRANSACTION KEYWORDS
+-- ============================================
+BEGIN TRANSACTION
+BEGIN TRAN
+COMMIT
+COMMIT TRANSACTION
+ROLLBACK
+ROLLBACK TRANSACTION
+SAVE TRANSACTION
+SAVEPOINT
+
+-- ============================================
+-- CONTROL FLOW
+-- ============================================
+IF
+ELSE
+WHILE
+BREAK
+CONTINUE
+GOTO
+RETURN
+WAITFOR
+TRY
+CATCH
+THROW
+RAISERROR
+
+-- ============================================
+-- SET OPERATORS
+-- ============================================
+UNION
+UNION ALL
+INTERSECT
+EXCEPT
+
+-- ============================================
+-- ALIASES AND IDENTIFIERS
+-- ============================================
+AS
+ALIAS
+
+-- ============================================
+-- CONSTRAINTS
+-- ============================================
+PRIMARY KEY
+FOREIGN KEY
+UNIQUE
+CHECK
+DEFAULT
+NOT NULL
+IDENTITY
+IDENTITY_INSERT
+
+-- ============================================
+-- SORTING AND FILTERING
+-- ============================================
+ORDER BY
+ASC
+DESC
+OFFSET
+FETCH
+NEXT
+FIRST
+TOP
+PERCENT
+WITH TIES
+
+-- ============================================
+-- ADVANCED QUERY FEATURES
+-- ============================================
+PIVOT
+UNPIVOT
+APPLY
+CROSS APPLY
+OUTER APPLY
+FOR XML
+FOR JSON
+OPENJSON
+JSON_VALUE
+JSON_QUERY
+JSON_MODIFY
+ISJSON
+
+-- ============================================
+-- TEMPORARY OBJECTS
+-- ============================================
+# (Local Temp Table)
+## (Global Temp Table)
+@ (Table Variable)
+DECLARE
+TABLE
+
+-- ============================================
+-- SYSTEM FUNCTIONS
+-- ============================================
+@@IDENTITY
+@@ROWCOUNT
+@@ERROR
+@@VERSION
+SCOPE_IDENTITY
+IDENT_CURRENT
+NEWID
+NEWSEQUENTIALID
+
+-- ============================================
+-- FULL TEXT SEARCH
+-- ============================================
+CONTAINS
+FREETEXT
+CONTAINSTABLE
+FREETEXTTABLE
+
+-- ============================================
+-- HIERARCHY AND GRAPH
+-- ============================================
+HIERARCHYID
+GetAncestor
+GetDescendant
+GetLevel
+GetRoot
+IsDescendantOf
+ToString
+Parse
+
+-- ============================================
+-- STATISTICAL FUNCTIONS
+-- ============================================
+PERCENTILE_CONT
+PERCENTILE_DISC
+PERCENT_RANK
+CUME_DIST
+
+-- ============================================
+-- SECURITY FUNCTIONS
+-- ============================================
+USER_NAME
+SUSER_NAME
+IS_SRVROLEMEMBER
+IS_MEMBER
+HAS_PERMS_BY_NAME
+
+-- ============================================
+-- META DATA FUNCTIONS
+-- ============================================
+COLUMNPROPERTY
+OBJECTPROPERTY
+OBJECT_ID
+OBJECT_NAME
+SCHEMA_ID
+SCHEMA_NAME
+DB_ID
+DB_NAME
+FILE_ID
+FILE_NAME
+INDEXPROPERTY
+TYPEPROPERTY
+
